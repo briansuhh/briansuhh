@@ -17,7 +17,7 @@ Portfolio and blog: <a href="https://briansebastian.dev">briansebastian.dev</a> 
       <p align="center">
         <a href="https://briansebastian.dev" target="blank">
           <img src="https://briansebastian.dev/icon-192.png"
-            alt="Portfolio" height="30" width="40" />
+            alt="Portfolio" height="30" width="30" />
         </a>
         <a href="https://www.linkedin.com/in/brisebas/" target="blank">
           <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg"
